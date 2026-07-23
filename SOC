@@ -31,3 +31,39 @@
     }
   }
 }
+
+archivo 2 
+
+{
+  "eventVersion": "2.1",
+  "eventSource": "aws:s3",
+  "awsRegion": "us-east-1",
+  "eventTime": "2026-03-10T15:26:40.584Z",
+  "eventName": "ObjectRemoved:Delete",
+  "userIdentity": {
+    "principalId": "AWS:AROAXO7YCSI6YNEJLVRII:prueba@xxx.com.co"
+  },
+  "requestParameters": {
+    "sourceIPAddress": "x.x.x.x"
+  },
+  "responseElements": {
+    "x-amz-request-id": "ZWF0DT9EDSMD7PPC",
+    "x-amz-id-2": "EiIMmiSflqZILvBlsWSCUHJGMyVDZCn0zQZTexJdkbzhJQ1tdkNil2wXaqku+RvZ5NoHXlNiimmhby8fEvBu/l+1ybAYnl4T"
+  },
+  "s3": {
+    "s3SchemaVersion": "1.0",
+    "configurationId": "YjZmMDlkMTYtNTEwNC00NDk1LThmMTEtMjlmOTAyMTdkNTZl",
+    "bucket": {
+      "name": "central-lm-qradar",
+      "ownerIdentity": {
+        "principalId": "A1DU9WLQMWBLZQ"
+      },
+      "arn": "arn:aws:s3:::central-lm-qradar"
+    },
+    "object": {
+      "key": "942612109087_CloudTrail_us-east-1_20240130T1430Z_5VR0rnC9X0T947LV.json",
+      "versionId": "4CEMF9ynZFzxxJmz3xXW19hpoBs1f2S2",
+      "sequencer": "0069B038308DB08C6F"
+    }
+  }
+}
