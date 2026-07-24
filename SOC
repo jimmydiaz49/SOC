@@ -1,1 +1,150 @@
 
+# Plan de Estudio Básico AWS - Infraestructura 
+
+## Estructura General 
+
+---
+
+## Dia lunes y martes — Fundamentos AWS & IAM
+NOTA: primero entender la teoria luego la pracitca en la cuenta de AWS con muchas ganas que vamos es con toda cuando termine esto y lo entienda continuamos con otros temitas relacionados.
+**Objetivo:** Entender el modelo de seguridad y acceso de AWS.
+
+| Tema | Recursos |
+|------|----------|
+que es AWS, crear una cuenta AWS
+| IAM: Users, Groups, Roles, Policies | AWS IAM Docs |
+| Principio de mínimo privilegio 
+| MFA, Access Keys, STS (AssumeRole)
+**Práctica:**
+- Crear un Role con politicas
+#####################################
+
+ VPC (Networking)
+
+**Objetivo:** Diseñar redes seguras en AWS.
+
+| Tema | Descripción |
+|------|-------------|
+| VPC, Subnets (públicas/privadas) 
+| Security Groups vs NACLs | Control de tráfico |
+| Flow Logs | Auditoría de tráfico |
+
+**Práctica:**
+- Crear VPC con subnets públicas y privadas
+- Configurar Security Groups con reglas mínimas
+#################################################
+
+ EC2 (Cómputo)
+
+**Objetivo:** Desplegar y gestionar instancias de cómputo.
+
+| Tema | Descripción |
+|------|-------------|
+| AMIs, tipos de instancia, Key Pairs | Creación de instancias |
+| EBS (tipos de volumen, snapshots) 
+| Elastic IPs, ENIs | Redes de EC2 |
+| IAM Instance Profile | Acceso seguro desde EC2 |
+| Auto Scaling Groups | Escalabilidad |
+
+**Práctica:**
+- Lanzar instancia en subnet privada con IAM Profile
+- Montar volumen EBS adicional
+
+##################################
+
+S3 (Almacenamiento de objetos)
+
+**Objetivo:** Gestionar almacenamiento de objetos de forma segura.
+
+| Tema | Descripción |
+|------|-------------|
+| Buckets, Objects, prefijos | Estructura básica |
+| Bucket Policies, Block Public Access
+| Versionado, Gestión del ciclo de vida |
+| Server-Side Encryption (SSE-S3, SSE-KMS) | Cifrado en reposo |
+
+**Práctica:**
+- Crear bucket privado con cifrado KMS
+- Política de bucket con acceso solo a un Role específico
+
+---
+
+##############################################
+KMS (Gestión de claves)
+
+**Objetivo:** Entender el cifrado y gestión de claves en AWS.
+
+| Tema | Descripción |
+|------|-------------|
+Q es KMS y su uso
+| Key Policies vs IAM Policies | Control de acceso a claves |
+| KMS con S3, RDS, EBS
+| Key rotation | Buenas prácticas |
+
+
+**Práctica:**
+- Crear CMK 
+- Cifrar objeto S3 con CMK
+
+---
+#############################################
+
+RDS (Base de datos gestionada)
+
+**Objetivo:**conocer bases de datos relacionales de forma segura.
+
+| Tema | Descripción |
+|------|-------------|
+Q es RDS tipos etc
+---
+##############################################
+
+Lambda (Serverless)
+
+**Objetivo:** Construir funciones serverless seguras.
+
+| Tema | Descripción |
+|------|-------------|
+Q es una funcion Lambda como interactua con python
+| Execution Role (IAM) | Permisos de la función |
+| Triggers: API GW, S3, SQS, EventBridge | Fuentes de eventos |
+| Timeouts, memory, concurrency | Optimización |
+
+
+**Práctica:**
+- Lambda con Execution Role mínimo
+desplegar codigo basico en lambda 
+
+###############################################
+
+Semana 9-10 — Integración & Seguridad transversal
+
+**Objetivo:** Conectar todos los servicios y adoptar buenas prácticas.
+
+| Tema | Descripción |
+|------|-------------|
+Q es y para que sirve 
+| CloudTrail, CloudWatch, GuardDuty, security hub | Monitoreo y detección |
+
+---
+
+## Recursos Recomendados
+
+| Recurso | URL |
+|---------|-----|
+| AWS Skill Builder (gratis) | skill.aws.amazon.com |
+| AWS Documentation | docs.aws.amazon.com |
+| AWS Well-Architected Labs | wellarchitectedlabs.com |
+| Workshops de AWS (gratuitos) | workshops.aws |
+| Cloud Quest (gamificado) | AWS Skill Builder |
+
+## Certificaciones alineadas
+
+1. **AWS Cloud Practitioner** — Fundamentos
+## Orden sugerido de estudio
+
+```
+IAM → VPC → EC2 → S3 → KMS → RDS → Lambda,Integración
+```
+
+Este orden respeta dependencias: IAM y VPC son la base de todo lo demás.
